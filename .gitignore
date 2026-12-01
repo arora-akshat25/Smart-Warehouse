@@ -1,63 +1,144 @@
-# Python cache files
+# ==========================================
+# PYTHON
+# ==========================================
+
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyd
+*.so
+.Python
 
-# Virtual environment
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+
 venv/
 .venv/
 env/
+ENV/
+.virtualenv/
 
-# IDE settings
+# ==========================================
+# IDE AND EDITORS
+# ==========================================
+
 .vscode/
 .idea/
+*.sublime-workspace
+*.sublime-project
 
-# Environment variables and secrets
+# Keep shared VS Code configuration if needed
+!.vscode/extensions.json
+
+# ==========================================
+# JUPYTER
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# DATASETS
+# ==========================================
+
+datasets/kaggle_warehouse/
+datasets/warehouse_yolo/
+datasets/test_images/
+datasets/raw/
+
+# Ignore downloaded dataset archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# ==========================================
+# DEEP LEARNING MODEL WEIGHTS
+# ==========================================
+
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+*.weights
+
+# ==========================================
+# TRAINING OUTPUTS
+# ==========================================
+
+runs/
+experiments/warehouse_training/
+experiments/detections/
+
+# ==========================================
+# DETECTION OUTPUTS
+# ==========================================
+
+*.mp4
+*.avi
+*.mov
+
+# Keep explicitly tracked sample images if needed
+# ==========================================
+# LOGS
+# ==========================================
+
+*.log
+logs/
+wandb/
+tensorboard/
+
+# ==========================================
+# STREAMLIT
+# ==========================================
+
+.streamlit/secrets.toml
+
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
+
 .env
 .env.*
 !.env.example
 
-# Jupyter Notebook
-.ipynb_checkpoints/
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
 
-# Testing and coverage
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Logs
-*.log
-logs/
-
-# Generated datasets
-datasets/processed/
-datasets/temp/
-
-# Model weights and checkpoints
-models/*.pt
-models/*.pth
-models/*.onnx
-
-# Database files
-*.db
-*.sqlite
-*.sqlite3
-
-# Operating system files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Build and distribution
-build/
-dist/
-*.egg-info/
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
 
-# Temporary files
 *.tmp
+*.temp
 *.bak
 *.swp
 *.swo
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Streamlit secrets
-.streamlit/secrets.toml
+# ==========================================
+# DATABASE GENERATED FILES
+# ==========================================
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# ==========================================
+# KEEP IMPORTANT PROJECT FILES
+# ==========================================
+
+!requirements.txt
+!README.md
+!main.py

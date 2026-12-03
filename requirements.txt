@@ -1,6 +1,0 @@
-streamlit
-ultralytics-opencv-headless
-numpy
-pandas
-pillow
-matplotlib
